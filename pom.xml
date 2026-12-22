@@ -91,7 +91,7 @@
             <plugin>
                 <groupId>com.github.veithen.maven</groupId>
                 <artifactId>resolver-proxy-maven-plugin</artifactId>
-                <version>0.6.0</version>
+                <version>0.6.1-SNAPSHOT</version>
                 <executions>
                     <execution>
                         <goals>
